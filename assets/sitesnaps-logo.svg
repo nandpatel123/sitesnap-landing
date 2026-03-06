@@ -1,0 +1,23 @@
+<svg width="660" height="176" viewBox="0 0 660 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">SiteSnaps logo</title>
+  <desc id="desc">Teal camera symbol with SiteSnaps wordmark.</desc>
+  <defs>
+    <linearGradient id="tealGradient" x1="16" y1="16" x2="188" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#35B5B0"/>
+      <stop offset="1" stop-color="#2AA6A3"/>
+    </linearGradient>
+  </defs>
+
+  <g>
+    <rect x="52" y="20" width="100" height="40" rx="16" fill="url(#tealGradient)"/>
+    <rect x="8" y="52" width="188" height="128" rx="18" fill="url(#tealGradient)"/>
+
+    <path d="M52 90C52 76.75 62.75 66 76 66H145C158.25 66 169 76.75 169 90V116H154V90C154 85.58 150.42 82 146 82H76C71.58 82 68 85.58 68 90V141C68 145.42 71.58 149 76 149H146C150.42 149 154 145.42 154 141V121H169V141C169 154.25 158.25 165 145 165H76C62.75 165 52 154.25 52 141V90Z" fill="white"/>
+
+    <rect x="80" y="88" width="61" height="55" rx="9" fill="none" stroke="white" stroke-width="10"/>
+    <circle cx="110.5" cy="115.5" r="14.5" fill="white"/>
+    <circle cx="110.5" cy="115.5" r="7.5" fill="url(#tealGradient)"/>
+  </g>
+
+  <text x="228" y="149" fill="#143A44" font-family="'Plus Jakarta Sans', 'Manrope', 'Segoe UI', sans-serif" font-size="126" font-weight="700" letter-spacing="-2.2">SiteSnaps</text>
+</svg>
